@@ -1,420 +1,757 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-D93C5SYZ3J"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D93C5SYZ3J"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
 
-  gtag('config', 'G-D93C5SYZ3J');
-</script>
+      gtag('config', 'G-D93C5SYZ3J');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeffrey McIntyre  Human Movement Specialist</title>
+    <title>Jeffrey McIntyre | Human Movement Specialist</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-main: #edf2f7; 
-            --card-bg: #ffffff; 
-            --primary: #0f2c59; 
-            --secondary: #3b82f6; 
-            --accent: #ff4a3a; 
-            --text-dark: #1a202c; 
-            --text-muted: #718096; 
-            --border-light: #e2e8f0; 
-            --shadow: 0 10px 40px rgba(15, 44, 89, 0.08); 
-            --radius: 12px; 
+            --bg-page: #f8fafc;
+            --surface: #ffffff;
+            --surface-subtle: #f1f5f9;
+            --ink-primary: #0f172a;
+            --ink-secondary: #334155;
+            --ink-muted: #64748b;
+            --brand-navy: #0f294a;
+            --brand-blue: #2563eb;
+            --brand-blue-soft: rgba(37, 99, 235, 0.08);
+            --brand-coral: #e11d48;
+            --brand-coral-soft: rgba(225, 29, 72, 0.08);
+            --brand-emerald: #059669;
+            --brand-emerald-soft: rgba(5, 150, 105, 0.1);
+            --border: #e2e8f0;
+            --border-strong: #cbd5e1;
+            --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-md: 0 12px 32px -8px rgba(15, 23, 42, 0.08);
+            --radius-lg: 16px;
+            --radius-md: 10px;
+            --radius-sm: 6px;
         }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
         body {
-            background-color: var(--bg-main);
-            color: var(--text-dark);
-            font-family: 'Lato', sans-serif; 
-            line-height: 1.6;
-            padding: 20px;
+            background-color: var(--bg-page);
+            background-image: radial-gradient(#cbd5e1 0.75px, transparent 0.75px);
+            background-size: 24px 24px;
+            color: var(--ink-primary);
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.65;
+            padding: 24px 16px 64px;
             min-height: 100vh;
             display: flex;
             justify-content: center;
-            background-image: 
-                radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.05) 0%, transparent 50%),
-                radial-gradient(circle at 0% 100%, rgba(255, 74, 58, 0.04) 0%, transparent 50%);
+            -webkit-font-smoothing: antialiased;
         }
 
-        h1, h2, .subtitle, .nav-btn, .job-title, .nav-instruction, .click-hint {
-            font-family: 'Oswald', sans-serif;
-            text-transform: uppercase;
-        }
-
-        .dashboard-container {
+        .container {
             width: 100%;
-            max-width: 900px;
-            position: relative;
+            max-width: 920px;
             display: flex;
             flex-direction: column;
-            gap: 24px;
+            gap: 20px;
         }
 
+        /* HEADER */
         header {
-            background: var(--card-bg);
-            padding: 30px;
-            border-radius: var(--radius);
-            box-shadow: var(--shadow);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 32px 28px;
+            box-shadow: var(--shadow-md);
             position: relative;
             overflow: hidden;
-            border: 1px solid var(--border-light);
         }
 
         @media (min-width: 768px) {
-            header { padding: 45px; }
+            header {
+                padding: 40px 44px;
+            }
         }
 
         header::before {
             content: "";
             position: absolute;
-            top: 0; left: 0; width: 100%; height: 6px;
-            background: linear-gradient(90deg, var(--secondary), var(--primary), var(--accent));
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--brand-navy), var(--brand-blue), var(--brand-coral));
         }
 
-        h1 { font-size: 2.2rem; color: var(--primary); font-weight: 700; letter-spacing: 1.5px; margin-bottom: 5px; }
+        .header-top {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
 
-        @media (min-width: 768px) { h1 { font-size: 3rem; } }
+        @media (min-width: 768px) {
+            .header-top {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: flex-start;
+            }
+        }
 
-        .subtitle { color: var(--secondary); font-weight: 700; font-size: 1.1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; letter-spacing: 1.5px; }
-
-        .contact-info { color: var(--text-muted); font-size: 0.95rem; margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
-
-        .pill { background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2); padding: 6px 14px; border-radius: 30px; font-size: 0.85rem; font-weight: 700; color: var(--secondary); letter-spacing: 0.5px; }
-
-        /* TACTILE NAVIGATION UI */
-        .nav-instruction {
+        .eyebrow {
+            font-family: 'JetBrains Mono', monospace;
             font-size: 0.75rem;
-            color: var(--accent);
-            letter-spacing: 2px;
-            margin-bottom: -12px;
-            margin-left: 5px;
-            font-weight: 700;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--brand-blue);
+            margin-bottom: 6px;
+            display: inline-block;
         }
 
-        nav {
+        h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 2.25rem;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: var(--ink-primary);
+            line-height: 1.1;
+        }
+
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 2.85rem;
+            }
+        }
+
+        .subtitle {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--ink-secondary);
+            margin-top: 6px;
+        }
+
+        .contact-bar {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-            margin-top: 5px;
-            margin-bottom: 5px;
+            margin-top: 22px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+
+        .contact-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--surface-subtle);
+            border: 1px solid var(--border);
+            color: var(--ink-primary);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.82rem;
+            font-weight: 500;
+            padding: 7px 14px;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+        }
+
+        .contact-pill:hover {
+            border-color: var(--brand-blue);
+            background: var(--brand-blue-soft);
+            color: var(--brand-blue);
+        }
+
+        .contact-pill-primary {
+            background: var(--brand-blue-soft);
+            border-color: rgba(37, 99, 235, 0.25);
+            color: var(--brand-blue);
+            font-weight: 600;
+        }
+
+        .contact-pill-primary:hover {
+            background: var(--brand-blue);
+            color: #ffffff;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: var(--brand-emerald-soft);
+            color: var(--brand-emerald);
+            border: 1px solid rgba(5, 150, 105, 0.22);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--brand-emerald);
+        }
+
+        /* SEGMENTED NAVIGATION */
+        .nav-wrapper {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 6px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
         }
 
         .nav-btn {
-            background: var(--card-bg);
-            border: 1px solid var(--border-light);
-            border-bottom: 4px solid var(--border-light);
-            color: var(--primary);
-            padding: 10px 15px;
-            border-radius: 10px;
+            flex: 1 1 150px;
+            background: transparent;
+            border: none;
+            border-radius: var(--radius-sm);
+            padding: 10px 14px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--ink-secondary);
             cursor: pointer;
-            transition: all 0.2s ease;
-            flex: 1 1 auto;
+            transition: all 0.18s ease;
             text-align: center;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-width: 140px;
-            animation: tabPulse 3s infinite;
-        }
-
-        .click-hint {
-            font-size: 0.65rem;
-            color: var(--secondary);
-            margin-top: 4px;
-            letter-spacing: 1px;
-            opacity: 0.8;
-        }
-
-        @keyframes tabPulse {
-            0% { transform: scale(1); }
-            50% { border-color: var(--secondary); box-shadow: 0 0 15px rgba(59, 130, 246, 0.15); }
-            100% { transform: scale(1); }
         }
 
         .nav-btn:hover {
-            border-color: var(--secondary);
-            transform: translateY(-2px);
-            animation: none;
+            color: var(--ink-primary);
+            background: var(--surface-subtle);
         }
 
         .nav-btn.active {
-            background: var(--primary);
+            background: var(--brand-navy);
             color: #ffffff;
-            border-color: var(--primary);
-            border-bottom: 4px solid #000;
-            box-shadow: inset 0 2px 5px rgba(0,0,0,0.3);
-            transform: translateY(1px);
-            animation: none;
+            box-shadow: 0 2px 6px rgba(15, 41, 74, 0.2);
         }
 
-        .nav-btn.active .click-hint {
-            color: rgba(255, 255, 255, 0.6);
-            display: none; /* Hide hint on active tab */
+        /* TAB CONTENT */
+        .tab-content {
+            display: none;
+            flex-direction: column;
+            gap: 18px;
+            animation: fadeIn 0.25s ease forwards;
         }
 
-        .content-area { min-height: 400px; position: relative; }
+        .tab-content.active {
+            display: flex;
+        }
 
-        .tab-content { display: none; animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
-        .tab-content.active { display: block; }
-
-        @keyframes slideUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
-
+        /* CARDS */
         .card {
-            background: var(--card-bg);
-            border-radius: var(--radius);
-            padding: 25px;
-            margin-bottom: 24px;
-            box-shadow: var(--shadow);
-            border: 1px solid var(--border-light);
-            border-left: 6px solid var(--secondary);
-            position: relative;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 26px 28px;
+            box-shadow: var(--shadow-sm);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
-        .card-accent { border-left-color: var(--accent); }
+        .card:hover {
+            border-color: var(--border-strong);
+            box-shadow: var(--shadow-md);
+        }
 
-        h2 { font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; font-weight: 700; letter-spacing: 0.5px; }
+        .card-featured {
+            border-left: 4px solid var(--brand-blue);
+        }
 
-        .job-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; flex-wrap: wrap; gap: 10px; }
+        .card-clinical {
+            border-left: 4px solid var(--brand-coral);
+        }
 
-        .job-title { font-size: 1.25rem; font-weight: 700; color: var(--primary); }
+        h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            color: var(--ink-primary);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
 
-        .job-date { color: #ffffff; font-family: 'Oswald', sans-serif; font-size: 0.85rem; font-weight: 700; background: var(--primary); padding: 6px 12px; border-radius: 6px; }
+        .lead-text {
+            color: var(--ink-secondary);
+            font-size: 0.98rem;
+            margin-bottom: 12px;
+        }
 
-        .card-accent .job-date { background: var(--accent); }
+        .lead-text:last-child {
+            margin-bottom: 0;
+        }
 
-        .job-company { color: var(--secondary); font-family: 'Oswald', sans-serif; font-weight: 700; margin-bottom: 8px; font-size: 1.05rem; letter-spacing: 1px; text-transform: uppercase; }
+        /* CREDENTIALS GRID */
+        .cred-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            margin-top: 8px;
+        }
 
-        .doc-link { display: inline-flex; align-items: center; gap: 8px; font-size: 0.9rem; font-family: 'Lato', sans-serif; font-weight: 700; color: var(--secondary) !important; background: rgba(59, 130, 246, 0.08); padding: 10px 14px; border-radius: 6px; text-decoration: none !important; border: 1px solid rgba(59, 130, 246, 0.2) !important; margin-top: 4px; margin-bottom: 16px; }
+        @media (min-width: 680px) {
+            .cred-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
 
-        ul { list-style: none; padding-left: 0; }
-        
-        li { position: relative; padding-left: 28px; margin-bottom: 12px; font-size: 1rem; color: var(--text-dark); }
+        .cred-item {
+            background: var(--surface-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+        }
 
-        li::before { content: "»"; position: absolute; left: 6px; top: 1px; color: var(--accent); font-size: 1.4rem; font-family: 'Oswald', sans-serif; }
+        .cred-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+        }
 
-        .highlight { color: var(--primary); font-weight: 700; background: rgba(59, 130, 246, 0.1); padding: 2px 6px; border-radius: 4px; }
+        .cred-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.3;
+        }
 
-        .progress-container { margin-top: 18px; }
-        .progress-header { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.95rem; font-weight: 700; color: var(--primary); font-family: 'Oswald', sans-serif; text-transform: uppercase;}
-        .progress-bar { height: 10px; background: var(--border-light); border-radius: 10px; overflow: hidden; }
-        .progress-fill { height: 100%; background: linear-gradient(90deg, var(--secondary), var(--accent)); width: 80%; border-radius: 10px; }
+        .cred-org {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--ink-muted);
+            margin-top: 4px;
+        }
 
+        .badge-verified {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            font-weight: 600;
+            background: var(--brand-emerald-soft);
+            color: var(--brand-emerald);
+            padding: 4px 9px;
+            border-radius: 6px;
+            white-space: nowrap;
+        }
+
+        .doc-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--brand-blue);
+            background: var(--surface);
+            padding: 9px 14px;
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            border: 1px solid var(--border-strong);
+            transition: all 0.15s ease;
+        }
+
+        .doc-link:hover {
+            background: var(--brand-blue);
+            color: #ffffff;
+            border-color: var(--brand-blue);
+        }
+
+        /* EXPERIENCE & CASE STUDIES */
+        .role-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+            margin-bottom: 4px;
+        }
+
+        .role-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--ink-primary);
+        }
+
+        .role-date {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--ink-secondary);
+            background: var(--surface-subtle);
+            border: 1px solid var(--border);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        .card-clinical .role-date {
+            background: var(--brand-coral-soft);
+            color: var(--brand-coral);
+            border-color: rgba(225, 29, 72, 0.2);
+        }
+
+        .role-org {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--brand-blue);
+            margin-bottom: 14px;
+        }
+
+        .role-org a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px dashed var(--brand-blue);
+        }
+
+        .role-org a:hover {
+            border-bottom-style: solid;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        li {
+            position: relative;
+            padding-left: 20px;
+            font-size: 0.95rem;
+            color: var(--ink-secondary);
+        }
+
+        li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--brand-blue);
+        }
+
+        .card-clinical li::before {
+            background: var(--brand-coral);
+        }
+
+        .tag-label {
+            font-weight: 700;
+            color: var(--ink-primary);
+        }
+
+        /* SKILLS GRID */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        @media (min-width: 720px) {
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* PRINT FRIENDLY: EXPAND ALL TABS WHEN PRINTING */
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+            }
+            .nav-wrapper {
+                display: none;
+            }
+            .tab-content {
+                display: flex !important;
+                margin-bottom: 18px;
+            }
+            .card, header {
+                box-shadow: none;
+                border: 1px solid #cbd5e1;
+                break-inside: avoid;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <div class="dashboard-container">
+    <div class="container">
         <header>
-            <h1>Jeffrey McIntyre</h1>
-            <div class="subtitle">Human Movement Specialist</div>
-            <div class="contact-info">
-                <span class="pill">347-447-4698</span>
-                <span class="pill">RedEyeCoding@gmail.com</span>
+            <div class="header-top">
+                <div>
+                    <span class="eyebrow">Corrective Exercise & Biomechanics</span>
+                    <h1>Jeffrey McIntyre</h1>
+                    <div class="subtitle">Human Movement Specialist (HMS) • Certified Personal Trainer (CPT)</div>
+                </div>
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span>Active Coaching Roster: 2 Clients</span>
+                </div>
+            </div>
+            <div class="contact-bar">
+                <a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer" class="contact-pill contact-pill-primary">FoundationLevelFitness.com</a>
+                <a href="tel:3474474698" class="contact-pill">347-447-4698</a>
+                <a href="mailto:RedEyeCoding@gmail.com" class="contact-pill">RedEyeCoding@gmail.com</a>
             </div>
         </header>
 
-        <div class="nav-instruction">[ ACTION REQUIRED: SELECT VIEW ]</div>
-        <nav>
-            <button class="nav-btn active" onclick="switchTab(event, 'overview')">
-                <span>Clinical Summary</span>
-                <span class="click-hint">ACTIVE VIEW</span>
-            </button>
-            <button class="nav-btn" onclick="switchTab(event, 'fitness')">
-                <span>Movement Protocol</span>
-                <span class="click-hint">CLICK TO VIEW</span>
-            </button>
-            <button class="nav-btn" onclick="switchTab(event, 'media')">
-                <span>Digital Education</span>
-                <span class="click-hint">CLICK TO VIEW</span>
-            </button>
-            <button class="nav-btn" onclick="switchTab(event, 'engineering')">
-                <span>Engineering Roots</span>
-                <span class="click-hint">CLICK TO VIEW</span>
-            </button>
-            <button class="nav-btn" onclick="switchTab(event, 'skills')">
-                <span>Diagnostic Matrix</span>
-                <span class="click-hint">CLICK TO VIEW</span>
-            </button>
+        <nav class="nav-wrapper" aria-label="Resume Sections">
+            <button class="nav-btn active" onclick="switchTab(event, 'overview')">Clinical Summary</button>
+            <button class="nav-btn" onclick="switchTab(event, 'fitness')">Movement & Coaching</button>
+            <button class="nav-btn" onclick="switchTab(event, 'media')">Digital Education</button>
+            <button class="nav-btn" onclick="switchTab(event, 'engineering')">Engineering Roots</button>
+            <button class="nav-btn" onclick="switchTab(event, 'skills')">Diagnostic Matrix</button>
         </nav>
 
-        <div class="content-area">
-            <div id="overview" class="tab-content active">
-                <div class="card">
-                    <h2>Professional Logic</h2>
-                    <p>I have 14 years of experience as a systems engineer and 25 years as a high-level athlete. I look at the human body through the lens of holistic system reliability—identifying mechanical "glitches" like poor hip rotation or joint instability before they lead to structural failure.</p>
-                    <p>I am transitioning from fixing servers to fixing human movement. I have a proven eye for isolating root-cause biomechanical failures and a deep respect for technical accuracy and clinical documentation.</p>
-                </div>
-                
-                <div class="card card-accent">
-                    <h2 style="color: var(--accent);">Active Credentials</h2>
-                    <div class="job-header">
-                        <span class="job-title">Human Movement Specialist (HMS)</span>
-                        <span class="job-date">Expected July 2026</span>
-                    </div>
-                    <div class="job-company">Brookbush Institute</div>
-                    <a href="Jeffrey-McIntyre-HMS-Transcript.pdf" target="_blank" class="doc-link">📄*Click Here* View Clinical Transcript [PDF]</a>
-                    <div class="progress-container">
-                        <div class="progress-header"><span>Completion Status</span><span style="color: var(--accent);">80%</span></div>
-                        <div class="progress-bar"><div class="progress-fill"></div></div>
-                    </div>
-
-                    <hr style="border: 0; border-top: 1px solid var(--border-light); margin: 24px 0;">
-
-                    <div class="job-header">
-                        <span class="job-title">Certified Personal Trainer (CPT)</span>
-                        <span class="job-date">Active (2025)</span>
-                    </div>
-                    <div class="job-company">Brookbush Institute</div>
-                    <a href="Jeffrey-McIntyre-CPT-Brookbush.pdf" target="_blank" class="doc-link" style="margin-bottom: 0;">📄*Click Here* To Verify Active Certification [PDF]</a>
-                </div>
+        <!-- OVERVIEW TAB -->
+        <section id="overview" class="tab-content active">
+            <div class="card card-featured">
+                <h2>Professional Logic</h2>
+                <p class="lead-text">I bring 14 years of experience as a systems engineer and 25 years as a high-level athlete. I look at the human body through the lens of full-system reliability—isolating mechanical faults like restricted hip rotation, foot-ankle compensations, or joint instability before they turn into structural breakdown.</p>
+                <p class="lead-text">Having transitioned from debugging enterprise infrastructure to correcting human movement, I apply root-cause diagnostic precision, structured strength programming, and strict documentation standards to client outcomes through <a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer" style="color: var(--brand-blue); font-weight: 600; text-decoration: none;">Foundation Level Fitness</a>.</p>
             </div>
 
-            <div id="fitness" class="tab-content">
-                <div class="card card-accent">
-                    <div class="job-header"><span class="job-title">Metabolic Reboot & Stabilization</span><span class="job-date">Current</span></div>
-                    <div class="job-company">Independent Case Study</div>
-                    
-                    <ul>
-                        <li><span class="highlight">The Strategy:</span> Bypassed standard routines for high-efficiency circuits based on time constraints.</li>
-                        <li><span class="highlight">The Result:</span> Client dropped 10 lbs while actively breaking physical barriers.</li>
-                    </ul>
-                </div>
-
-                <div class="card card-accent">
-                    <div class="job-header"><span class="job-title">Plantar Fasciitis Corrective Intervention</span><span class="job-date">Current</span></div>
-                    <div class="job-company">Independent Case Study</div>
-                    <ul>
-                        <li><span class="highlight">The Setup:</span> Took over a chronic Plantar Fasciitis case where standard physical therapy interventions and previous exercises had stalled out.</li>
-<li><span class="highlight">The Result:</span> Produced significant symptomatic relief and decreased pain levels by neutralizing lower-extremity compensations. Currently stabilizing gait mechanics through an ongoing corrective protocol.</li>                    </ul>
-                </div>
-                
-                <div class="card">
-                    <div class="job-header">
-                        <span class="job-title">Technique Instructor (Modern Arnis)</span>
-                        <span class="job-date">2022 – 2023</span>
+            <div class="card">
+                <h2>Verified Credentials</h2>
+                <div class="cred-grid">
+                    <div class="cred-item">
+                        <div>
+                            <div class="cred-top">
+                                <div class="cred-title">Human Movement Specialist (HMS)</div>
+                                <span class="badge-verified">Certified (2026)</span>
+                            </div>
+                            <div class="cred-org">Brookbush Institute</div>
+                        </div>
+                        <a href="HMScert.pdf" target="_blank" class="doc-link">View HMS Certificate [PDF]</a>
                     </div>
-                    <div class="job-company">Village Martial Arts Institute</div>
-                    <ul>
-                        <li><span class="highlight">Weaponry Mechanics:</span> Instructed students in high-velocity stick fighting, focusing on the mechanical deconstruction of rotational force and weapon-based kinetic chains.</li>
-                        <li><span class="highlight">Proper Technique Audit:</span> Applied a rigorous mechanical framework to ensure proper technique, focusing on joint centering during complex, high-speed striking patterns.</li>
-                        <li><span class="highlight">Structural Stabilization:</span> Developed drills specifically for stabilizing the wrist, elbow, and shoulder joints to prevent injury during high-impact weaponry training.</li>
-                    </ul>
-                </div>
-                
-                <div class="card card-accent">
-                    <div class="job-header"><span class="job-title">Kinematic Striking Practitioner (Boxing)</span><span class="job-date">2018 – 2020</span></div>
-                    <div class="job-company">Gleason's Boxing Gym (New York City)</div>
-                    <ul>
-                        <li><span class="highlight">The Focus:</span> Dedicated two years strictly to the mechanical deconstruction of boxing, analyzing rotational force generation and cross-body kinetic sequencing.</li>
-                        <li><span class="highlight">The Logic:</span> Opted out of active competition to prioritize pure movement analysis, studying how the lower body generates torque that transfers efficiently through the core and into the upper extremities without structural degradation.</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <div class="job-header"><span class="job-title">Senior Practitioner & Technique Coach</span><span class="job-date">2013 – 2017</span></div>
-                    <div class="job-company">Coban's Muay Thai Camp (New York City)</div>
-                    <ul>
-                        <li><span class="highlight">The Reality:</span> Functioned as a primary sparring anchor for the camp. Rather than building a traditional competitive fight record, I accumulated thousands of rounds of live, high-resistance sparring to stress-test biomechanics and kinetic force against dozens of different body types.</li>
-                        <li><span class="highlight">The Application:</span> Translated that elite, practical experience into a coaching role. Lowered injury rates for incoming students by implementing a "form-first" mechanical audit, fixing hip and shoulder alignment during their initial training phases.</li>
-                        <li><span class="highlight">The Logic:</span> Deconstructed high-speed striking mechanics into safe, teachable systems. Consistently identified early signs of physical fatigue to correct form before it led to structural strain or joint injury.</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <div class="job-header"><span class="job-title">Professional BMX Athlete (Flatland)</span><span class="job-date">2005 – 2012</span></div>
-                    <div class="job-company">Self-Directed</div>
-                    <ul>
-                        <li><span class="highlight">Result:</span> Maintained a 7-year professional career in a high-impact sport through self-directed recovery and mechanical maintenance.</li>
-                        <li>Mastered elite-level balance and proprioception, gaining a deep practical understanding of the body's kinetic chain and deceleration mechanics.</li>
-                    </ul>
+
+                    <div class="cred-item">
+                        <div>
+                            <div class="cred-top">
+                                <div class="cred-title">Certified Personal Trainer (CPT)</div>
+                                <span class="badge-verified">Active (2025)</span>
+                            </div>
+                            <div class="cred-org">Brookbush Institute</div>
+                        </div>
+                        <a href="Jeffrey-McIntyre-CPT-Brookbush.pdf" target="_blank" class="doc-link">Verify CPT Certification [PDF]</a>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <div id="media" class="tab-content">
-                <div class="card card-accent">
-                    <div class="job-header"><span class="job-title">Biomechanical Technical Visualizer</span><span class="job-date">Current</span></div>
-                    <div class="job-company"><a href="https://www.youtube.com/@BodyDouble-Workout" target="_blank">BodyDouble (Digital Education Platform)</a></div>
-                    <ul><li>Designing high-retention technical visualizers to translate movement science into digestible formats.</li></ul>
+        <!-- FITNESS & COACHING TAB -->
+        <section id="fitness" class="tab-content">
+            <div class="card card-clinical">
+                <div class="role-header">
+                    <span class="role-title">Client Case 01: Metabolic Reboot & Progressive Conditioning</span>
+                    <span class="role-date">Current (8 Months)</span>
                 </div>
+                <div class="role-org"><a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer">Foundation Level Fitness</a> • Active 1-on-1 Client</div>
+                <ul>
+                    <li><span class="tag-label">The Strategy:</span> Replaced generic, high-volume routines with structured, time-efficient strength and conditioning circuits built around the client's schedule and baseline movement mechanics.</li>
+                    <li><span class="tag-label">The Result:</span> Sustained consistent programming over 8 consecutive months; client dropped 10 lbs, improved work capacity, and broke through longstanding physical plateaus without joint flare-ups.</li>
+                </ul>
             </div>
 
-            <div id="engineering" class="tab-content">
-                <div class="card card-accent">
-                    <div class="job-header"><span class="job-title">Technical Operations Engineer</span><span class="job-date">June 2022 – May 2025</span></div>
-                    <div class="job-company">Salesloft (Remote Tier 3 Engineer)</div>
-                    <ul>
-                        <li><span class="highlight">Result:</span> Protected $4.26M in annual revenue and prevented an additional $2.2M in customer loss by serving as the final technical anchor for enterprise-level failures.</li>
-                        <li><span class="highlight">Result:</span> Engineered a one-week manual maintenance and deployment cycle down to 10 seconds of automated code using Python.</li>
-                        <li><span class="highlight">Accuracy:</span> Maintained 100% integrity in technical documentation and diagnostic logs, a discipline I am now applying to medical charting.</li>
-                        <li><span class="highlight">Pedagogical Communication:</span> Hosted live company webinars and authored technical documentation to break down complex engineering concepts for non-technical teams. This directly translates to clinical practice: the ability to educate a patient on their biomechanical faults without overwhelming them with medical jargon.</li>
-                    </ul>
+            <div class="card card-clinical">
+                <div class="role-header">
+                    <span class="role-title">Client Case 02: Chronic Plantar Fasciitis Corrective Protocol</span>
+                    <span class="role-date">Current</span>
                 </div>
-                <div class="card">
-                    <div class="job-header"><span class="job-title">Carrier-Grade Operations Engineer</span><span class="job-date">March 2013 – June 2022</span></div>
-                    <div class="job-company">Vocal IP (New York City)</div>
-                    <ul>
-        <li><span class="highlight">Infrastructure Reliability:</span> Primary engineer responsible for the physical hardware build-outs, configuration, and full-stack debugging of Cisco, Fortigate, and Juniper infrastructure.</li>
-        <li><span class="highlight">High-Compliance Diagnostics:</span> Maintained 99.9% uptime for carrier-grade networks serving mission-critical healthcare and financial clients for nearly a decade.</li>
-        <li><span class="highlight">Protocol Synchronization:</span> Managed and troubleshot large-scale enterprise VoIP deployments, ensuring seamless communication across complex, multi-site infrastructures.</li>
-        <li><span class="highlight">Root-Cause Logic:</span> Applied a rigorous diagnostic framework to identify and resolve hardware and software failures in high-pressure production environments, maintaining 100% integrity in technical diagnostic logs.</li>
-    </ul>
-                </div>
-                <div class="card">
-                    <div class="job-header"><span class="job-title">Mechanical Technician & Educator</span><span class="job-date">2002 – 2006</span></div>
-                    <div class="job-company">REcycle-A-Bicycle</div>
-                    <ul>
-                        <li><span class="highlight">The Challenge:</span> Tasked with breaking down complex hardware systems (drivetrains, kinetic tension, structural alignment) into fundamental, easily digestible concepts for non-technical youth audiences.</li>
-                        <li><span class="highlight">The Application:</span> Volunteered as a guest educator at The School for the Urban Environment (2003 – 2004), successfully teaching 5th graders how to perform basic mechanical repairs over a dedicated one-semester program.</li>
-                        <li><span class="highlight">The Logic:</span> Developed a simplified pedagogical framework to teach root-cause mechanical troubleshooting. This explicitly translates to clinical practice: the ability to process complex biomechanical data and deliver it to a patient as a clear, simple, actionable movement cue without overwhelming them with jargon.</li>
-                    </ul>l>
-                </div>
+                <div class="role-org"><a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer">Foundation Level Fitness</a> • Active 1-on-1 Client</div>
+                <ul>
+                    <li><span class="tag-label">The Setup:</span> Took on an active client dealing with chronic Plantar Fasciitis after standard physical therapy routines and prior exercises had stalled.</li>
+                    <li><span class="tag-label">The Result:</span> Reduced daily pain levels and resolved acute flare-ups by addressing upstream lower-extremity compensations, ankle mobility, and progressive tissue loading; currently rebuilding long-term gait mechanics.</li>
+                </ul>
             </div>
 
-            <div id="skills" class="tab-content">
-                <div class="card">
+            <div class="card card-featured">
+                <div class="role-header">
+                    <span class="role-title">Senior Practitioner & Mechanics / Strength Coach</span>
+                    <span class="role-date">2013 – 2017</span>
+                </div>
+                <div class="role-org">Coban's Muay Thai Camp</div>
+                <ul>
+                    <li><span class="tag-label">Kinetic-Chain Mechanics Coaching:</span> Coached incoming students and active fighters through proper striking and footwork mechanics—breaking down hip rotation, ground-reaction force transfer, and shoulder alignment so techniques produced power without joint strain.</li>
+                    <li><span class="tag-label">Targeted Strength Training:</span> Built supplementary strength and stability protocols specifically designed to support proper mechanics, strengthening the core, glutes, hips, and posterior chain so athletes could hold alignment under high-output fatigue.</li>
+                    <li><span class="tag-label">Live Sparring & Fatigue Audits:</span> Served as a primary sparring anchor across thousands of live rounds, stress-testing movement mechanics against varied body types and spotting early breakdown from fatigue to correct form before injury occurred.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="role-header">
+                    <span class="role-title">Technique Instructor (Modern Arnis)</span>
+                    <span class="role-date">2022 – 2023</span>
+                </div>
+                <div class="role-org">Village Martial Arts Institute</div>
+                <ul>
+                    <li><span class="tag-label">Weaponry Mechanics:</span> Instructed students in high-velocity stick fighting, focusing on the mechanical deconstruction of rotational force and weapon-based kinetic chains.</li>
+                    <li><span class="tag-label">Proper Technique Audit:</span> Applied a strict mechanical framework to maintain joint centering during complex, high-speed striking patterns.</li>
+                    <li><span class="tag-label">Structural Stabilization:</span> Developed targeted conditioning drills for the wrist, elbow, and shoulder complex to prevent overuse injuries during high-impact training.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="role-header">
+                    <span class="role-title">Kinematic Striking Practitioner (Boxing)</span>
+                    <span class="role-date">2018 – 2020</span>
+                </div>
+                <div class="role-org">Gleason's Boxing Gym</div>
+                <ul>
+                    <li><span class="tag-label">The Focus:</span> Dedicated two years strictly to the mechanical deconstruction of boxing, analyzing rotational force generation and cross-body kinetic sequencing.</li>
+                    <li><span class="tag-label">The Logic:</span> Opted out of active competition to focus on pure movement analysis—studying how the lower body generates torque that transfers through the core into the upper extremities without structural degradation.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="role-header">
+                    <span class="role-title">Professional BMX Athlete (Flatland)</span>
+                    <span class="role-date">2005 – 2012</span>
+                </div>
+                <div class="role-org">Self-Directed</div>
+                <ul>
+                    <li><span class="tag-label">Longevity & Recovery:</span> Maintained a 7-year professional career in a high-impact discipline through self-directed mobility, recovery, and mechanical maintenance.</li>
+                    <li><span class="tag-label">Proprioception & Control:</span> Developed high-level balance, spatial awareness, and deceleration control across complex rotational movements.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- MEDIA TAB -->
+        <section id="media" class="tab-content">
+            <div class="card card-featured">
+                <div class="role-header">
+                    <span class="role-title">Biomechanical Technical Visualizer</span>
+                    <span class="role-date">Current</span>
+                </div>
+                <div class="role-org"><a href="https://www.youtube.com/@BodyDouble-Workout" target="_blank" rel="noopener noreferrer">BodyDouble (Digital Education Platform)</a></div>
+                <ul>
+                    <li><span class="tag-label">Anatomical Breakdowns:</span> Produce clear visualizers and educational breakdowns that translate complex movement science and muscle mechanics into practical, actionable cues.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ENGINEERING TAB -->
+        <section id="engineering" class="tab-content">
+            <div class="card card-featured">
+                <div class="role-header">
+                    <span class="role-title">Technical Operations Engineer</span>
+                    <span class="role-date">June 2022 – May 2025</span>
+                </div>
+                <div class="role-org">Salesloft (Remote Tier 3 Engineer)</div>
+                <ul>
+                    <li><span class="tag-label">Result:</span> Protected $4.26M in annual revenue and prevented an additional $2.2M in customer churn by serving as the final technical escalation anchor for enterprise failures.</li>
+                    <li><span class="tag-label">Automation:</span> Reduced a one-week manual maintenance and deployment cycle down to 10 seconds of automated execution using Python.</li>
+                    <li><span class="tag-label">Documentation Accuracy:</span> Maintained 100% integrity in technical documentation and diagnostic logs—a habit directly applied to client movement assessments and progress charting.</li>
+                    <li><span class="tag-label">Clear Communication:</span> Hosted live company webinars and wrote plain-English documentation to explain complex systems to non-technical audiences, translating directly to educating clients on movement faults without overwhelming jargon.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="role-header">
+                    <span class="role-title">Carrier-Grade Operations Engineer</span>
+                    <span class="role-date">March 2013 – June 2022</span>
+                </div>
+                <div class="role-org">Vocal IP</div>
+                <ul>
+                    <li><span class="tag-label">Infrastructure Reliability:</span> Primary engineer responsible for physical hardware build-outs, configuration, and full-stack debugging of Cisco, Fortigate, and Juniper infrastructure.</li>
+                    <li><span class="tag-label">High-Compliance Diagnostics:</span> Maintained 99.9% uptime for carrier-grade networks serving healthcare and financial clients for nearly a decade.</li>
+                    <li><span class="tag-label">Protocol Synchronization:</span> Managed and debugged large-scale enterprise VoIP deployments across multi-site infrastructures.</li>
+                    <li><span class="tag-label">Root-Cause Logic:</span> Applied systematic variable isolation to resolve hardware and software failures in high-pressure production environments.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="role-header">
+                    <span class="role-title">Mechanical Technician & Educator</span>
+                    <span class="role-date">2002 – 2006</span>
+                </div>
+                <div class="role-org">REcycle-A-Bicycle</div>
+                <ul>
+                    <li><span class="tag-label">Mechanical Breakdown:</span> Translated physical hardware systems (drivetrains, kinetic tension, structural alignment) into clear, fundamentals-first lessons for youth audiences.</li>
+                    <li><span class="tag-label">Classroom Instruction:</span> Volunteered as a guest educator at The School for the Urban Environment (2003 – 2004), teaching 5th graders how to diagnose and perform mechanical repairs across a one-semester program.</li>
+                    <li><span class="tag-label">Coaching Transfer:</span> Built a repeatable teaching method around root-cause troubleshooting—processing mechanical data and delivering one clear, actionable adjustment at a time.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SKILLS TAB -->
+        <section id="skills" class="tab-content">
+            <div class="skills-grid">
+                <div class="card card-clinical">
                     <h2>Clinical Biomechanics</h2>
                     <ul>
-                        <li><span class="highlight">Movement Assessment:</span> Identifying poor joint alignment, compensations, and gait issues.</li>
-                        <li><span class="highlight">Form Correction:</span> Skilled at giving clear, simple cues to fix technique and prevent joint strain.</li>
-                        <li><span class="highlight">System Diagnostics:</span> Root-cause analysis for movement dysfunction in the kinetic chain (e.g., Upper/Lower Body Dysfunction, Lumbo-Pelvic-Hip Complex).</li>
+                        <li><span class="tag-label">Movement Assessment:</span> Identifying joint malalignment, kinetic-chain compensations, and gait dysfunctions.</li>
+                        <li><span class="tag-label">Corrective Strength Programming:</span> Pairing mobility work with targeted strength training so clients can hold proper alignment under load.</li>
+                        <li><span class="tag-label">Form Cueing:</span> Delivering concise, plain-English cues to correct technique and reduce joint stress.</li>
+                        <li><span class="tag-label">System Diagnostics:</span> Root-cause analysis across the Lumbo-Pelvic-Hip Complex (LPHC), lower extremity, and shoulder girdle.</li>
                     </ul>
                 </div>
-                <div class="card card-accent">
+
+                <div class="card card-featured">
                     <h2>Engineering & Operations</h2>
                     <ul>
-                        <li><span class="highlight">Operational Standards:</span> Experienced in high-accuracy data logging and maintaining detailed operational records within a high-compliance professional environment.</li>
-                        <li><span class="highlight">Automation & Logic:</span> Python scripting, API interaction, and isolating variables to diagnose system-wide failures.</li>
+                        <li><span class="tag-label">Operational Standards:</span> High-accuracy data logging, assessment tracking, and structured record keeping in high-compliance settings.</li>
+                        <li><span class="tag-label">Automation & Logic:</span> Python scripting, API integration, and systematic variable isolation to diagnose complex failures.</li>
                     </ul>
                 </div>
             </div>
-        </div>
+        </section>
     </div>
 
     <script>
         function switchTab(event, tabId) {
             const buttons = document.querySelectorAll('.nav-btn');
-            buttons.forEach(btn => {
-                btn.classList.remove('active');
-                btn.querySelector('.click-hint').textContent = 'CLICK TO VIEW';
-            });
+            buttons.forEach(btn => btn.classList.remove('active'));
+
             const contents = document.querySelectorAll('.tab-content');
             contents.forEach(content => content.classList.remove('active'));
-            
+
             event.currentTarget.classList.add('active');
-            event.currentTarget.querySelector('.click-hint').textContent = 'ACTIVE VIEW';
             document.getElementById(tabId).classList.add('active');
         }
     </script>
 </body>
 </html>
+
+```
