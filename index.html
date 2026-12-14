@@ -136,7 +136,7 @@
         }
 
         .subtitle {
-            font-size: 1.05rem;
+            font-size: 1.02rem;
             font-weight: 600;
             color: var(--ink-secondary);
             margin-top: 6px;
@@ -323,7 +323,7 @@
 
         @media (min-width: 680px) {
             .cred-grid {
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: repeat(3, 1fr);
             }
         }
 
@@ -347,14 +347,14 @@
 
         .cred-title {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.08rem;
+            font-size: 1.05rem;
             font-weight: 700;
             color: var(--ink-primary);
             line-height: 1.3;
         }
 
         .cred-org {
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             font-weight: 600;
             color: var(--ink-muted);
             margin-top: 4px;
@@ -526,9 +526,9 @@
         <header>
             <div class="header-top">
                 <div>
-                    <span class="eyebrow">Corrective Exercise & Biomechanics</span>
+                    <span class="eyebrow">Corrective Exercise &amp; Online Coaching</span>
                     <h1>Jeffrey McIntyre</h1>
-                    <div class="subtitle">Human Movement Specialist (HMS) • Certified Personal Trainer (CPT)</div>
+                    <div class="subtitle">Human Movement Specialist (HMS) &bull; Certified Personal Trainer (CPT) &bull; Online Personal Training Specialist (OPTS)</div>
                 </div>
                 <div class="status-badge">
                     <span class="status-dot"></span>
@@ -537,6 +537,7 @@
             </div>
             <div class="contact-bar">
                 <a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer" class="contact-pill contact-pill-primary">FoundationLevelFitness.com</a>
+                <a href="https://www.youtube.com/@BodyDouble-Workout" target="_blank" rel="noopener noreferrer" class="contact-pill">YouTube: BodyDouble</a>
                 <a href="tel:3474474698" class="contact-pill">347-447-4698</a>
                 <a href="mailto:RedEyeCoding@gmail.com" class="contact-pill">RedEyeCoding@gmail.com</a>
             </div>
@@ -544,7 +545,7 @@
 
         <nav class="nav-wrapper" aria-label="Resume Sections">
             <button class="nav-btn active" onclick="switchTab(event, 'overview')">Clinical Summary</button>
-            <button class="nav-btn" onclick="switchTab(event, 'fitness')">Movement & Coaching</button>
+            <button class="nav-btn" onclick="switchTab(event, 'fitness')">Movement &amp; Coaching</button>
             <button class="nav-btn" onclick="switchTab(event, 'media')">Digital Education</button>
             <button class="nav-btn" onclick="switchTab(event, 'engineering')">Engineering Roots</button>
             <button class="nav-btn" onclick="switchTab(event, 'skills')">Diagnostic Matrix</button>
@@ -564,12 +565,23 @@
                     <div class="cred-item">
                         <div>
                             <div class="cred-top">
+                                <div class="cred-title">Online Personal Training Specialist (OPTS)</div>
+                                <span class="badge-verified">Certified</span>
+                            </div>
+                            <div class="cred-org">Academy of Superior Online Coaching (ASOC)</div>
+                        </div>
+                        <a href="OPTS%20CERTIFIED.pdf" target="_blank" rel="noopener noreferrer" class="doc-link">View OPTS Certificate [PDF]</a>
+                    </div>
+
+                    <div class="cred-item">
+                        <div>
+                            <div class="cred-top">
                                 <div class="cred-title">Human Movement Specialist (HMS)</div>
                                 <span class="badge-verified">Certified (2026)</span>
                             </div>
                             <div class="cred-org">Brookbush Institute</div>
                         </div>
-                        <a href="HMScert.pdf" target="_blank" class="doc-link">View HMS Certificate [PDF]</a>
+                        <a href="HMScert.pdf" target="_blank" rel="noopener noreferrer" class="doc-link">View HMS Certificate [PDF]</a>
                     </div>
 
                     <div class="cred-item">
@@ -580,7 +592,7 @@
                             </div>
                             <div class="cred-org">Brookbush Institute</div>
                         </div>
-                        <a href="Jeffrey-McIntyre-CPT-Brookbush.pdf" target="_blank" class="doc-link">Verify CPT Certification [PDF]</a>
+                        <a href="Jeffrey-McIntyre-CPT-Brookbush.pdf" target="_blank" rel="noopener noreferrer" class="doc-link">Verify CPT Certification [PDF]</a>
                     </div>
                 </div>
             </div>
@@ -590,10 +602,10 @@
         <section id="fitness" class="tab-content">
             <div class="card card-clinical">
                 <div class="role-header">
-                    <span class="role-title">Client Case 01: Metabolic Reboot & Progressive Conditioning</span>
+                    <span class="role-title">Client Case 01: Metabolic Reboot &amp; Progressive Conditioning</span>
                     <span class="role-date">Current (8 Months)</span>
                 </div>
-                <div class="role-org"><a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer">Foundation Level Fitness</a> • Active 1-on-1 Client</div>
+                <div class="role-org"><a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer">Foundation Level Fitness</a> &bull; Active 1-on-1 Client</div>
                 <ul>
                     <li><span class="tag-label">The Strategy:</span> Replaced generic, high-volume routines with structured, time-efficient strength and conditioning circuits built around the client's schedule and baseline movement mechanics.</li>
                     <li><span class="tag-label">The Result:</span> Sustained consistent programming over 8 consecutive months; client dropped 10 lbs, improved work capacity, and broke through longstanding physical plateaus without joint flare-ups.</li>
@@ -605,7 +617,7 @@
                     <span class="role-title">Client Case 02: Chronic Plantar Fasciitis Corrective Protocol</span>
                     <span class="role-date">Current</span>
                 </div>
-                <div class="role-org"><a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer">Foundation Level Fitness</a> • Active 1-on-1 Client</div>
+                <div class="role-org"><a href="https://FoundationLevelFitness.com" target="_blank" rel="noopener noreferrer">Foundation Level Fitness</a> &bull; Active 1-on-1 Client</div>
                 <ul>
                     <li><span class="tag-label">The Setup:</span> Took on an active client dealing with chronic Plantar Fasciitis after standard physical therapy routines and prior exercises had stalled.</li>
                     <li><span class="tag-label">The Result:</span> Reduced daily pain levels and resolved acute flare-ups by addressing upstream lower-extremity compensations, ankle mobility, and progressive tissue loading; currently rebuilding long-term gait mechanics.</li>
@@ -614,14 +626,14 @@
 
             <div class="card card-featured">
                 <div class="role-header">
-                    <span class="role-title">Senior Practitioner & Mechanics / Strength Coach</span>
+                    <span class="role-title">Senior Practitioner &amp; Mechanics / Strength Coach</span>
                     <span class="role-date">2013 – 2017</span>
                 </div>
                 <div class="role-org">Coban's Muay Thai Camp</div>
                 <ul>
                     <li><span class="tag-label">Kinetic-Chain Mechanics Coaching:</span> Coached incoming students and active fighters through proper striking and footwork mechanics—breaking down hip rotation, ground-reaction force transfer, and shoulder alignment so techniques produced power without joint strain.</li>
                     <li><span class="tag-label">Targeted Strength Training:</span> Built supplementary strength and stability protocols specifically designed to support proper mechanics, strengthening the core, glutes, hips, and posterior chain so athletes could hold alignment under high-output fatigue.</li>
-                    <li><span class="tag-label">Live Sparring & Fatigue Audits:</span> Served as a primary sparring anchor across thousands of live rounds, stress-testing movement mechanics against varied body types and spotting early breakdown from fatigue to correct form before injury occurred.</li>
+                    <li><span class="tag-label">Live Sparring &amp; Fatigue Audits:</span> Served as a primary sparring anchor across thousands of live rounds, stress-testing movement mechanics against varied body types and spotting early breakdown from fatigue to correct form before injury occurred.</li>
                 </ul>
             </div>
 
@@ -657,10 +669,10 @@
                 </div>
                 <div class="role-org">Self-Directed</div>
                 <ul>
-                    <li><span class="tag-label">Longevity & Recovery:</span> Maintained a 7-year professional career in a high-impact discipline through self-directed mobility, recovery, and mechanical maintenance.</li>
-                    <li><span class="tag-label">Proprioception & Control:</span> Developed high-level balance, spatial awareness, and deceleration control across complex rotational movements.</li>
+                    <li><span class="tag-label">Longevity &amp; Recovery:</span> Maintained a 7-year professional career in a high-impact discipline through self-directed mobility, recovery, and mechanical maintenance.</li>
+                    <li><span class="tag-label">Proprioception &amp; Control:</span> Developed high-level balance, spatial awareness, and deceleration control across complex rotational movements.</li>
                 </ul>
-                <a href="https://www.youtube.com/watch?v=B_8PJ5hYJcE" target="_blank" rel="noopener noreferrer" class="doc-link doc-link-inline">Watch Flatland BMX Clip (Balance & Control) →</a>
+                <a href="https://www.youtube.com/watch?v=B_8PJ5hYJcE" target="_blank" rel="noopener noreferrer" class="doc-link doc-link-inline">Watch Flatland BMX Clip (Balance &amp; Control) &rarr;</a>
             </div>
         </section>
 
@@ -671,10 +683,11 @@
                     <span class="role-title">Biomechanical Technical Visualizer</span>
                     <span class="role-date">Current</span>
                 </div>
-                <div class="role-org"><a href="https://www.youtube.com/@BodyDouble-Workout" target="_blank" rel="noopener noreferrer">BodyDouble (Digital Education Platform)</a></div>
+                <div class="role-org"><a href="https://www.youtube.com/@BodyDouble-Workout" target="_blank" rel="noopener noreferrer">BodyDouble (YouTube Digital Education Platform)</a></div>
                 <ul>
                     <li><span class="tag-label">Anatomical Breakdowns:</span> Produce clear visualizers and educational breakdowns that translate complex movement science and muscle mechanics into practical, actionable cues.</li>
                 </ul>
+                <a href="https://www.youtube.com/@BodyDouble-Workout" target="_blank" rel="noopener noreferrer" class="doc-link doc-link-inline">Visit BodyDouble YouTube Channel &rarr;</a>
             </div>
         </section>
 
@@ -710,7 +723,7 @@
 
             <div class="card">
                 <div class="role-header">
-                    <span class="role-title">Mechanical Technician & Educator</span>
+                    <span class="role-title">Mechanical Technician &amp; Educator</span>
                     <span class="role-date">2002 – 2006</span>
                 </div>
                 <div class="role-org">REcycle-A-Bicycle</div>
@@ -736,10 +749,10 @@
                 </div>
 
                 <div class="card card-featured">
-                    <h2>Engineering & Operations</h2>
+                    <h2>Engineering &amp; Operations</h2>
                     <ul>
                         <li><span class="tag-label">Operational Standards:</span> High-accuracy data logging, assessment tracking, and structured record keeping in high-compliance settings.</li>
-                        <li><span class="tag-label">Automation & Logic:</span> Python scripting, API integration, and systematic variable isolation to diagnose complex failures.</li>
+                        <li><span class="tag-label">Automation &amp; Logic:</span> Python scripting, API integration, and systematic variable isolation to diagnose complex failures.</li>
                     </ul>
                 </div>
             </div>
